@@ -1,0 +1,635 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Massage Assistant — Virtual Assistants for Australian Massage Therapists</title>
+<meta name="description" content="Reclaim your table time. Massage Assistant pairs Australian massage therapists with trained virtual assistants who handle bookings, reminders, invoicing and client follow-ups." />
+<meta name="robots" content="index,follow" />
+<link rel="canonical" href="https://massageassistant.com.au/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Massage Assistant — VAs for Massage Therapists" />
+<meta property="og:description" content="Trained virtual assistants for remedial, relaxation, sports and mobile massage businesses across Australia." />
+<meta property="og:url" content="https://massageassistant.com.au/" />
+<meta property="og:site_name" content="Massage Assistant" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231a1a2e'/%3E%3Ctext x='50%25' y='58%25' text-anchor='middle' font-family='Georgia,serif' font-size='36' font-weight='700' fill='%23c9a84c'%3EM%3C/text%3E%3C/svg%3E" />
+<style>
+  :root{
+    --navy:#1a1a2e;
+    --navy-soft:#232344;
+    --gold:#c9a84c;
+    --gold-deep:#a8873a;
+    --ink:#1f2230;
+    --muted:#5a6072;
+    --line:#e6e8ef;
+    --bg:#ffffff;
+    --tint:#f7f5ee;
+    --radius:14px;
+    --shadow:0 10px 30px rgba(15,15,35,.08);
+    --maxw:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Inter","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:"Georgia","Times New Roman",serif;font-weight:700;letter-spacing:-.01em;line-height:1.2;margin:0 0 .5em}
+  h1{font-size:clamp(2.1rem,4.6vw,3.4rem)}
+  h2{font-size:clamp(1.7rem,3vw,2.25rem);color:var(--navy)}
+  h3{font-size:1.2rem}
+  p{margin:0 0 1em}
+  a{color:var(--navy);text-decoration:underline;text-decoration-color:rgba(201,168,76,.6);text-underline-offset:3px}
+  a:hover{text-decoration-color:var(--gold)}
+  .container{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+
+  /* Header */
+  header.site{
+    background:var(--navy);
+    color:#fff;
+    position:sticky;top:0;z-index:20;
+    border-bottom:1px solid rgba(201,168,76,.25);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 24px;max-width:var(--maxw);margin:0 auto}
+  .brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-family:Georgia,serif;font-size:1.25rem;font-weight:700}
+  .brand-mark{
+    width:36px;height:36px;border-radius:8px;
+    background:linear-gradient(135deg,var(--gold),var(--gold-deep));
+    display:grid;place-items:center;color:var(--navy);font-weight:800;font-family:Georgia,serif;
+  }
+  .brand span.accent{color:var(--gold)}
+  nav.primary{display:flex;gap:22px;align-items:center}
+  nav.primary a{color:#e7e8ef;text-decoration:none;font-size:.95rem}
+  nav.primary a:hover{color:var(--gold)}
+  .btn{
+    display:inline-block;padding:12px 20px;border-radius:999px;
+    font-weight:600;text-decoration:none;border:1px solid transparent;
+    transition:transform .1s ease, background .2s ease, color .2s ease, border-color .2s ease;
+    cursor:pointer;font-size:.98rem;line-height:1;
+  }
+  .btn-gold{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+  .btn-gold:hover{background:#d8b761;color:var(--navy)}
+  .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+  .btn-navy{background:var(--navy);color:#fff;border-color:var(--navy)}
+  .btn-navy:hover{background:#0f0f24}
+  .btn-lg{padding:16px 28px;font-size:1.05rem}
+
+  /* Hero — plain navy, no image */
+  .hero{
+    background:var(--navy);
+    color:#fff;
+    padding:88px 0 96px;
+    border-bottom:4px solid var(--gold);
+    position:relative;
+  }
+  .hero h1{color:#fff}
+  .hero .eyebrow{
+    display:inline-block;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--gold);font-size:.8rem;font-weight:600;margin-bottom:18px;
+    border:1px solid rgba(201,168,76,.5);padding:6px 12px;border-radius:999px;
+  }
+  .hero p.lede{font-size:1.2rem;color:#d8dae6;max-width:640px;margin-bottom:30px}
+  .hero .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:28px}
+  .hero .trust{display:flex;flex-wrap:wrap;gap:22px;color:#aeb3c6;font-size:.95rem}
+  .hero .trust b{color:var(--gold);font-weight:700}
+
+  /* Sections */
+  section{padding:84px 0}
+  section.alt{background:var(--tint)}
+  .eyebrow-dark{
+    display:inline-block;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--gold-deep);font-size:.78rem;font-weight:700;margin-bottom:14px;
+  }
+  .lead{font-size:1.1rem;color:var(--muted);max-width:720px}
+
+  /* Pain grid */
+  .grid{display:grid;gap:22px}
+  .grid.cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .grid.cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grid.cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}
+  @media (max-width:900px){
+    .grid.cols-3,.grid.cols-4{grid-template-columns:repeat(2,minmax(0,1fr))}
+    nav.primary{display:none}
+    section{padding:64px 0}
+    .hero{padding:72px 0 80px}
+  }
+  @media (max-width:560px){
+    .grid.cols-2,.grid.cols-3,.grid.cols-4{grid-template-columns:1fr}
+  }
+
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px;box-shadow:var(--shadow);
+  }
+  .card h3{margin-top:6px;color:var(--navy)}
+  .card .icon{
+    width:44px;height:44px;border-radius:10px;
+    background:rgba(201,168,76,.15);color:var(--gold-deep);
+    display:grid;place-items:center;font-weight:800;font-family:Georgia,serif;font-size:1.1rem;
+  }
+
+  /* Services list */
+  .services{list-style:none;padding:0;margin:0;display:grid;gap:14px;grid-template-columns:repeat(2,1fr)}
+  .services li{
+    background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);
+    padding:18px 20px;border-radius:10px;
+  }
+  .services li b{display:block;color:var(--navy);font-family:Georgia,serif;font-size:1.05rem;margin-bottom:4px}
+  @media (max-width:700px){.services{grid-template-columns:1fr}}
+
+  /* How it works */
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;counter-reset:step}
+  .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;position:relative}
+  .step::before{
+    counter-increment:step;content:counter(step,decimal-leading-zero);
+    position:absolute;top:-18px;left:22px;background:var(--navy);color:var(--gold);
+    font-family:Georgia,serif;font-weight:700;font-size:.95rem;
+    padding:6px 10px;border-radius:8px;letter-spacing:.1em;
+  }
+  .step h3{margin-top:8px}
+  @media (max-width:900px){.steps{grid-template-columns:repeat(2,1fr)}}
+  @media (max-width:560px){.steps{grid-template-columns:1fr}}
+
+  /* Testimonials */
+  .quote{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px;position:relative;
+  }
+  .quote::before{
+    content:"“";position:absolute;top:-6px;left:18px;
+    font-family:Georgia,serif;font-size:4rem;color:var(--gold);line-height:1;
+  }
+  .quote p{font-size:1.02rem;color:#2a2f45;margin-top:16px}
+  .who{display:flex;align-items:center;gap:12px;margin-top:14px}
+  .avatar{
+    width:42px;height:42px;border-radius:50%;
+    background:var(--navy);color:var(--gold);
+    display:grid;place-items:center;font-weight:700;font-family:Georgia,serif;
+  }
+  .who b{color:var(--navy);display:block;font-family:Georgia,serif}
+  .who span{color:var(--muted);font-size:.9rem}
+  .stars{color:var(--gold);letter-spacing:2px;font-size:.95rem}
+
+  /* Pricing */
+  .price{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:30px;display:flex;flex-direction:column;gap:14px;
+  }
+  .price.featured{border:2px solid var(--gold);box-shadow:var(--shadow);position:relative}
+  .price.featured::after{
+    content:"Most popular";position:absolute;top:-12px;right:20px;
+    background:var(--gold);color:var(--navy);padding:4px 12px;border-radius:999px;
+    font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  }
+  .price h3{color:var(--navy);margin-bottom:0}
+  .price .amt{font-family:Georgia,serif;font-size:2.2rem;color:var(--navy)}
+  .price .amt small{font-size:.9rem;color:var(--muted);font-family:Inter,sans-serif}
+  .price ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+  .price li::before{content:"✓";color:var(--gold-deep);font-weight:800;margin-right:8px}
+
+  /* FAQ */
+  details.faq{
+    background:#fff;border:1px solid var(--line);border-radius:10px;
+    padding:16px 20px;margin-bottom:12px;
+  }
+  details.faq[open]{border-color:var(--gold)}
+  details.faq summary{
+    cursor:pointer;font-weight:600;color:var(--navy);font-family:Georgia,serif;
+    list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;
+  }
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";color:var(--gold-deep);font-size:1.4rem;font-weight:700}
+  details.faq[open] summary::after{content:"–"}
+  details.faq p{margin-top:10px;color:#374056}
+
+  /* CTA strip */
+  .cta-strip{
+    background:var(--navy);color:#fff;border-radius:var(--radius);
+    padding:44px;display:flex;align-items:center;justify-content:space-between;gap:24px;
+    border:1px solid rgba(201,168,76,.35);
+  }
+  .cta-strip h2{color:#fff;margin:0}
+  .cta-strip p{color:#c8cbd9;margin:6px 0 0;max-width:540px}
+  @media (max-width:780px){.cta-strip{flex-direction:column;align-items:flex-start;padding:30px}}
+
+  /* Form */
+  form.contact{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:28px;display:grid;gap:14px;box-shadow:var(--shadow);
+  }
+  form.contact label{font-weight:600;color:var(--navy);font-size:.92rem}
+  form.contact input,form.contact select,form.contact textarea{
+    width:100%;padding:12px 14px;border:1px solid var(--line);border-radius:10px;
+    font:inherit;color:var(--ink);background:#fff;
+  }
+  form.contact input:focus,form.contact select:focus,form.contact textarea:focus{
+    outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(201,168,76,.2)
+  }
+  .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:600px){.row2{grid-template-columns:1fr}}
+  .form-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:start}
+  @media (max-width:900px){.form-wrap{grid-template-columns:1fr}}
+  .notice{font-size:.85rem;color:var(--muted)}
+
+  /* Footer */
+  footer.site{
+    background:var(--navy);color:#c8cbd9;padding:48px 0 28px;margin-top:20px;
+    border-top:4px solid var(--gold);
+  }
+  footer.site a{color:#e7e8ef;text-decoration:none}
+  footer.site a:hover{color:var(--gold)}
+  .foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
+  @media (max-width:800px){.foot{grid-template-columns:1fr 1fr}}
+  @media (max-width:480px){.foot{grid-template-columns:1fr}}
+  .foot h4{color:#fff;font-family:Georgia,serif;margin:0 0 12px;font-size:1rem}
+  .foot ul{list-style:none;padding:0;margin:0;display:grid;gap:8px;font-size:.95rem}
+  .legal{
+    margin-top:36px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;color:#9aa0b6;font-size:.88rem;
+  }
+  .gold{color:var(--gold)}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="nav">
+    <a href="#" class="brand" aria-label="Massage Assistant home">
+      <span class="brand-mark">M</span>
+      <span>Massage<span class="accent">Assistant</span></span>
+    </a>
+    <nav class="primary" aria-label="Primary">
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a href="#start" class="btn btn-gold">Book a discovery call</a>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="container">
+    <span class="eyebrow">For Australian massage therapists</span>
+    <h1>Spend more time on the table. <br/>Let a trained VA run the rest.</h1>
+    <p class="lede">Bookings, reminders, invoicing, rebookings, and client care — handled by a dedicated virtual assistant who understands how a massage clinic actually runs.</p>
+    <div class="cta-row">
+      <a href="#start" class="btn btn-gold btn-lg">Get matched with a VA</a>
+      <a href="#how" class="btn btn-ghost btn-lg">See how it works</a>
+    </div>
+    <div class="trust">
+      <span><b>1:1</b> dedicated VA, not a call centre</span>
+      <span><b>AU</b> business hours cover</span>
+      <span><b>No lock-in</b> — cancel any time</span>
+    </div>
+  </div>
+</section>
+
+<section id="problem">
+  <div class="container">
+    <span class="eyebrow-dark">The hidden cost of running a clinic</span>
+    <h2>Every message you answer is another hour off the table.</h2>
+    <p class="lead">Most remedial and relaxation therapists we speak to are spending 10–15 hours a week on admin that doesn't pay. That's a full day of clients, gone. Massage Assistant gives you that day back.</p>
+
+    <div class="grid cols-3" style="margin-top:34px">
+      <div class="card">
+        <div class="icon">⧉</div>
+        <h3>Phone tag with new clients</h3>
+        <p>Missed calls become missed bookings. Your VA answers, qualifies, and books — while you're mid-treatment.</p>
+      </div>
+      <div class="card">
+        <div class="icon">₳</div>
+        <h3>Invoicing that drags on</h3>
+        <p>Health-fund claims, HICAPS follow-ups, unpaid invoices — reconciled and chased so nothing slips.</p>
+      </div>
+      <div class="card">
+        <div class="icon">◎</div>
+        <h3>No-shows and gaps</h3>
+        <p>Automated confirmations, waitlist fills, and proactive rebookings keep your diary full without the chase.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="alt">
+  <div class="container">
+    <span class="eyebrow-dark">What your VA can take off your hands</span>
+    <h2>Purpose-built for massage and bodywork clinics.</h2>
+    <p class="lead">We train every VA on the tools you already use — Cliniko, Timely, Halaxy, Power Diary, Google Workspace — and on the rhythms of a busy treatment room.</p>
+
+    <ul class="services" style="margin-top:34px">
+      <li><b>Booking management</b>Answer enquiries, book, reschedule, and manage your diary across phone, email, SMS, DMs.</li>
+      <li><b>Client communications</b>Intake forms, pre-treatment questionnaires, post-session check-ins, birthday and seasonal offers.</li>
+      <li><b>Invoicing & payments</b>Raise invoices, chase unpaid accounts, reconcile Stripe/Square/HICAPS, Xero bookkeeping prep.</li>
+      <li><b>Health-fund claims</b>Submit and follow up on rebates, handle client questions about gap payments and item codes.</li>
+      <li><b>Inbox triage</b>Zero-inbox policy: reply, flag, or escalate so you only touch what genuinely needs you.</li>
+      <li><b>Rebooking & retention</b>Call lapsed clients, fill cancellations from the waitlist, and keep your calendar 85%+ booked.</li>
+      <li><b>Social & review requests</b>Schedule posts, request Google reviews, respond to DMs in your voice.</li>
+      <li><b>Onboarding & SOPs</b>Document the way you work so your VA — and your business — can scale without you.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="how">
+  <div class="container">
+    <span class="eyebrow-dark">How it works</span>
+    <h2>From overwhelmed to off-the-clock in about two weeks.</h2>
+    <p class="lead">We don't just drop a VA in your inbox and wish you luck. Every placement comes with a structured onboarding led by a senior operations manager.</p>
+
+    <div class="steps" style="margin-top:50px">
+      <div class="step">
+        <h3>Discovery call</h3>
+        <p>30-minute chat to understand your clinic, your tools, and the hours draining your week.</p>
+      </div>
+      <div class="step">
+        <h3>Matched VA</h3>
+        <p>We hand-pick a VA from our AU-trained roster with the right temperament and software experience.</p>
+      </div>
+      <div class="step">
+        <h3>Guided onboarding</h3>
+        <p>Two weeks of shadowing, SOP-building, and system access — we run it so you don't have to manage it.</p>
+      </div>
+      <div class="step">
+        <h3>Go live & grow</h3>
+        <p>Your VA takes the reins. A senior ops lead reviews performance monthly and adjusts scope as you scale.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews" class="alt">
+  <div class="container">
+    <span class="eyebrow-dark">What therapists are saying</span>
+    <h2>Built on referrals from clinic owners like you.</h2>
+
+    <div class="grid cols-3" style="margin-top:34px">
+      <figure class="quote">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>I was drowning in rebooking calls between clients. Within three weeks my VA was handling all of it — my Thursday admin block disappeared and I picked up an extra eight treatments that week.</p>
+        <figcaption class="who">
+          <div class="avatar">NH</div>
+          <div><b>Nadia Hollister</b><span>Remedial therapist · Fitzroy North, VIC</span></div>
+        </figcaption>
+      </figure>
+
+      <figure class="quote">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>The health-fund claim follow-ups alone paid for the service twice over in the first month. I didn't realise how much revenue I was leaving on the table until someone was actually chasing it.</p>
+        <figcaption class="who">
+          <div class="avatar">DP</div>
+          <div><b>Darren Petropoulos</b><span>Clinic owner · Newstead, QLD</span></div>
+        </figcaption>
+      </figure>
+
+      <figure class="quote">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>My VA feels like a real part of the clinic — clients message her by name. I finally took a week off without the business collapsing or my inbox exploding.</p>
+        <figcaption class="who">
+          <div class="avatar">SK</div>
+          <div><b>Suvanna Kittithornkul</b><span>Mobile massage · Perth, WA</span></div>
+        </figcaption>
+      </figure>
+
+      <figure class="quote">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>Onboarding was the part I was most nervous about — I'm not a "systems" person. They built every SOP with me on Zoom. Now when a VA goes on leave, the backup is up to speed in an afternoon.</p>
+        <figcaption class="who">
+          <div class="avatar">EM</div>
+          <div><b>Eliza Marchetti-Whyte</b><span>Sports massage · Adelaide, SA</span></div>
+        </figcaption>
+      </figure>
+
+      <figure class="quote">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>I was sceptical that a VA could handle the tone of a bodywork practice. She's warmer with first-time clients than I am. Enquiry-to-booking went from 54% to 81%.</p>
+        <figcaption class="who">
+          <div class="avatar">BO</div>
+          <div><b>Bodhi Okonkwo</b><span>Pregnancy & remedial · Byron Bay, NSW</span></div>
+        </figcaption>
+      </figure>
+
+      <figure class="quote">
+        <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+        <p>Opened a second location last spring and only needed to hire one extra therapist instead of front-of-house staff. The VA covers both diaries and nothing has fallen through.</p>
+        <figcaption class="who">
+          <div class="avatar">JR</div>
+          <div><b>Jilian Rafferty-Ng</b><span>Dual-clinic owner · Hobart, TAS</span></div>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="container">
+    <span class="eyebrow-dark">Simple, transparent plans</span>
+    <h2>Month-to-month. No setup fees. AU-billed in AUD.</h2>
+    <p class="lead">All plans include a dedicated VA, senior ops oversight, backup cover during leave, and full Australian Privacy Principles (APP) compliance.</p>
+
+    <div class="grid cols-3" style="margin-top:34px">
+      <div class="price">
+        <h3>Part-time</h3>
+        <div class="amt">$1,490<small>/month</small></div>
+        <p class="notice">Ideal for solo therapists.</p>
+        <ul>
+          <li>20 hrs / week dedicated VA</li>
+          <li>Bookings, reminders, rebookings</li>
+          <li>Inbox + DM triage</li>
+          <li>Monthly ops review</li>
+        </ul>
+        <a href="#start" class="btn btn-navy">Start part-time</a>
+      </div>
+
+      <div class="price featured">
+        <h3>Full-time</h3>
+        <div class="amt">$2,690<small>/month</small></div>
+        <p class="notice">Our most-booked plan.</p>
+        <ul>
+          <li>40 hrs / week dedicated VA</li>
+          <li>Everything in Part-time</li>
+          <li>Invoicing & health-fund claims</li>
+          <li>SOP documentation</li>
+          <li>Bi-weekly ops review</li>
+        </ul>
+        <a href="#start" class="btn btn-gold">Start full-time</a>
+      </div>
+
+      <div class="price">
+        <h3>Clinic</h3>
+        <div class="amt">From $4,990<small>/month</small></div>
+        <p class="notice">Multi-practitioner or multi-site.</p>
+        <ul>
+          <li>Multiple VAs, shared team lead</li>
+          <li>Everything in Full-time</li>
+          <li>Xero bookkeeping prep</li>
+          <li>Recruiting & onboarding for new therapists</li>
+          <li>Weekly ops review</li>
+        </ul>
+        <a href="#start" class="btn btn-navy">Talk to us</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="alt">
+  <div class="container">
+    <span class="eyebrow-dark">Frequently asked</span>
+    <h2>Answers before you book the call.</h2>
+
+    <div style="margin-top:26px;max-width:860px">
+      <details class="faq">
+        <summary>Who are the virtual assistants and where are they based?</summary>
+        <p>Massage Assistant is a specialisation of <a href="https://virtualassistant.com.au/">virtualassistant.com.au</a>. Our VAs are trained in our Manila and Cebu offices to Australian service standards, supervised by AU-based operations leads, and work your business hours.</p>
+      </details>
+
+      <details class="faq">
+        <summary>How quickly can a VA start?</summary>
+        <p>Most therapists are matched within 3 business days of the discovery call and fully onboarded inside two weeks. Urgent placements can be accelerated.</p>
+      </details>
+
+      <details class="faq">
+        <summary>What software do your VAs know?</summary>
+        <p>We've placed VAs across Cliniko, Timely, Halaxy, Power Diary, Square Appointments, Acuity, Google Workspace, Microsoft 365, Xero, MYOB, Stripe, Square, and HICAPS. If you use it, we've likely trained for it.</p>
+      </details>
+
+      <details class="faq">
+        <summary>How do you handle client privacy and health information?</summary>
+        <p>All VAs sign confidentiality agreements, operate on secured endpoints, and are trained on the Australian Privacy Principles. We never export client records and we use least-privilege access to your clinic software.</p>
+      </details>
+
+      <details class="faq">
+        <summary>What happens if my VA is sick or on leave?</summary>
+        <p>Every account has a trained backup VA briefed on your SOPs, so cover is seamless. You're never left staring at a ringing phone.</p>
+      </details>
+
+      <details class="faq">
+        <summary>Is there a lock-in contract?</summary>
+        <p>No. Plans are month-to-month with 30 days' notice to cancel or pause.</p>
+      </details>
+
+      <details class="faq">
+        <summary>Can a VA actually sound like part of my clinic?</summary>
+        <p>Yes. We build a voice guide with you during onboarding — tone, greetings, booking scripts, even how you handle specific client questions. Clients regularly think they're talking to someone in your practice.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="start">
+  <div class="container">
+    <div class="form-wrap">
+      <div>
+        <span class="eyebrow-dark">Book a 30-minute discovery call</span>
+        <h2>Tell us about your clinic. We'll map the first 10 hours a VA can take off your plate.</h2>
+        <p class="lead">No pitch deck, no pressure. If we're not the right fit, we'll say so.</p>
+        <div class="cta-strip" style="margin-top:28px">
+          <div>
+            <h2 style="font-size:1.35rem">Prefer the parent brand?</h2>
+            <p>Massage Assistant is a vertical of <span class="gold">virtualassistant.com.au</span> — explore VA services across other professions, accounting, legal, trades, and e-commerce.</p>
+          </div>
+          <a href="https://virtualassistant.com.au/" class="btn btn-gold" rel="noopener">Visit virtualassistant.com.au</a>
+        </div>
+      </div>
+
+      <form class="contact" action="https://virtualassistant.com.au/contact" method="post" novalidate>
+        <div>
+          <label for="name">Your name</label>
+          <input id="name" name="name" required autocomplete="name" />
+        </div>
+        <div class="row2">
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required autocomplete="email" />
+          </div>
+          <div>
+            <label for="phone">Mobile</label>
+            <input id="phone" name="phone" type="tel" required autocomplete="tel" />
+          </div>
+        </div>
+        <div class="row2">
+          <div>
+            <label for="clinic">Clinic / business name</label>
+            <input id="clinic" name="clinic" />
+          </div>
+          <div>
+            <label for="size">Practitioners</label>
+            <select id="size" name="size">
+              <option>Just me</option>
+              <option>2–3</option>
+              <option>4–8</option>
+              <option>9+</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label for="help">What do you need help with?</label>
+          <textarea id="help" name="help" rows="4" placeholder="e.g. bookings, rebookings, health-fund claims, inbox"></textarea>
+        </div>
+        <button type="submit" class="btn btn-gold btn-lg">Request discovery call</button>
+        <p class="notice">By submitting, you agree to be contacted by Massage Assistant, a service of virtualassistant.com.au.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot">
+      <div>
+        <a href="#" class="brand" style="margin-bottom:12px">
+          <span class="brand-mark">M</span>
+          <span>Massage<span class="accent">Assistant</span></span>
+        </a>
+        <p style="max-width:320px">Trained virtual assistants for Australian massage therapists. A specialisation of <a href="https://virtualassistant.com.au/">virtualassistant.com.au</a>.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Booking management</a></li>
+          <li><a href="#services">Invoicing & claims</a></li>
+          <li><a href="#services">Inbox triage</a></li>
+          <li><a href="#services">Rebooking & retention</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@massageassistant.com.au">hello@massageassistant.com.au</a></li>
+          <li><a href="tel:+611300000000">1300 000 000</a></li>
+          <li><a href="https://virtualassistant.com.au/">virtualassistant.com.au</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span id="yr"></span> Massage Assistant · ABN registered in Australia. All rights reserved.</span>
+      <span><a href="/sitemap.xml">Sitemap</a> · <a href="https://virtualassistant.com.au/privacy">Privacy</a> · <a href="https://virtualassistant.com.au/terms">Terms</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
